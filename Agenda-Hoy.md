@@ -1,49 +1,53 @@
-# 📅 AGENDA DEL DÍA - Martes 01 de Diciembre, 2026
+# 📅 AGENDA DEL DÍA — Miércoles 2 de Diciembre, 2026
 
-> Generada automáticamente | Horario laboral: 09:00 - 19:00
-
----
-
-## 🎯 RESUMEN EJECUTIVO
-
-**Estado del día:** Sin tareas pendientes registradas en TAREAS.md  
-**Total tareas activas:** 0  
-**Completadas hoy:** 0  
-**Recomendación:** Llena las tareas en TAREAS.md para que el agente las organice automáticamente cada mañana.
+> Generada automáticamente | Horario laboral: 09:00 – 19:00
 
 ---
 
-## 🔴 URGENTES — Para hoy
+## 🔴 URGENTES HOY
 
-> No hay tareas urgentes registradas.
-
----
-
-## 🟡 IMPORTANTES — Esta semana
-
-> No hay tareas importantes registradas.
+> ⚠️ **Sin tareas urgentes registradas.** El archivo TAREAS.md tiene solo plantillas de ejemplo.
 
 ---
 
-## 🟢 NORMAL — Próximas semanas
+## 🟡 IMPORTANTES ESTA SEMANA
 
-> No hay tareas normales registradas.
+> ⚠️ **Sin tareas importantes registradas.**
+
+---
+
+## 🟢 PRÓXIMAS SEMANAS
+
+> ⚠️ **Sin tareas normales registradas.**
 
 ---
 
 ## ✅ COMPLETADAS HOY
 
-> Ninguna registrada aún.
+_(Ninguna registrada aún)_
 
 ---
 
-## 💡 CÓMO USAR TU AGENDA
+## 📊 RESUMEN EJECUTIVO
 
-1. **Agrega tareas** en `TAREAS.md` con fecha límite
-2. **El agente escanea** cada mañana y genera esta agenda
-3. **Marca completadas** con `✅` en TAREAS.md
-4. **Recibes el resumen** por email cada día laboral
+| Categoría       | Cantidad |
+|-----------------|----------|
+| 🔴 Urgentes     | 0        |
+| 🟡 Importantes  | 0        |
+| 🟢 Normal       | 0        |
+| ✅ Completadas  | 0        |
 
 ---
 
-*Próximo escaneo automático: Mañana a las 09:00*
+## 💡 ACCIÓN REQUERIDA
+
+**Tu lista de tareas está vacía.** Para activar el sistema, edita `TAREAS.md` y agrega tus tareas reales con sus fechas límite. El agente las organizará automáticamente en tu próxima agenda diaria.
+
+**Pasos rápidos:**
+1. Abre `TAREAS.md`
+2. Reemplaza "Tarea 1", "Tarea 2", etc. con tus tareas reales
+3. Agrega la fecha límite de cada una
+4. El agente se encargará del resto cada mañana ✅
+
+---
+_Próximo escaneo: Automático cada mañana_
