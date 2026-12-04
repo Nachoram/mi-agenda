@@ -1,53 +1,51 @@
-# 📅 AGENDA DEL DÍA — Miércoles 2 de Diciembre, 2026
+# 📅 Agenda del Día — Viernes 4 de Diciembre de 2026
 
-> Generada automáticamente | Horario laboral: 09:00 – 19:00
-
----
-
-## 🔴 URGENTES HOY
-
-> ⚠️ **Sin tareas urgentes registradas.** El archivo TAREAS.md tiene solo plantillas de ejemplo.
+> Generado automáticamente a las 09:00 | Horario laboral: 9:00–19:00
 
 ---
 
-## 🟡 IMPORTANTES ESTA SEMANA
+## 🔴 URGENTES — Acción inmediata
 
-> ⚠️ **Sin tareas importantes registradas.**
-
----
-
-## 🟢 PRÓXIMAS SEMANAS
-
-> ⚠️ **Sin tareas normales registradas.**
+> _(Sin tareas urgentes registradas — ¡actualiza TAREAS.md!)_
 
 ---
 
-## ✅ COMPLETADAS HOY
+## 🟡 IMPORTANTES — Esta semana
 
-_(Ninguna registrada aún)_
-
----
-
-## 📊 RESUMEN EJECUTIVO
-
-| Categoría       | Cantidad |
-|-----------------|----------|
-| 🔴 Urgentes     | 0        |
-| 🟡 Importantes  | 0        |
-| 🟢 Normal       | 0        |
-| ✅ Completadas  | 0        |
+> _(Sin tareas importantes registradas)_
 
 ---
 
-## 💡 ACCIÓN REQUERIDA
+## 🟢 NORMAL — Sin prisa
 
-**Tu lista de tareas está vacía.** Para activar el sistema, edita `TAREAS.md` y agrega tus tareas reales con sus fechas límite. El agente las organizará automáticamente en tu próxima agenda diaria.
+> _(Sin tareas normales registradas)_
 
-**Pasos rápidos:**
+---
+
+## ✅ Completadas hoy
+
+> _(Ninguna aún — el día acaba de comenzar)_
+
+---
+
+## 📋 Resumen Ejecutivo
+
+| Indicador        | Valor |
+|-----------------|-------|
+| Total activas   | 0     |
+| Urgentes hoy    | 0     |
+| Completadas hoy | 0     |
+| Estado general  | ⚪ Pizarra en blanco |
+
+---
+
+### ⚡ Acción recomendada
+**TAREAS.md está vacío.** Dedica los primeros 15 minutos (9:00–9:15) a rellenar tus tareas reales:
 1. Abre `TAREAS.md`
-2. Reemplaza "Tarea 1", "Tarea 2", etc. con tus tareas reales
-3. Agrega la fecha límite de cada una
-4. El agente se encargará del resto cada mañana ✅
+2. Reemplaza los placeholders con tus tareas reales
+3. Añade fechas límite
+4. El agente las organizará automáticamente mañana
 
 ---
-_Próximo escaneo: Automático cada mañana_
+
+*Próximo escaneo automático: mañana a las 9:00*
