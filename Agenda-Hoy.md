@@ -1,51 +1,65 @@
-# 📅 Agenda del Día — Viernes 4 de Diciembre de 2026
+# 📅 AGENDA DEL DÍA — Sábado 5 de diciembre de 2026
 
-> Generado automáticamente a las 09:00 | Horario laboral: 9:00–19:00
+> Generada automáticamente | Horario laboral: 9:00–19:00
 
 ---
 
 ## 🔴 URGENTES — Acción inmediata
 
-> _(Sin tareas urgentes registradas — ¡actualiza TAREAS.md!)_
+### Trabajo
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
+
+### Personal
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
 
 ---
 
 ## 🟡 IMPORTANTES — Esta semana
 
-> _(Sin tareas importantes registradas)_
+### Trabajo
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
+
+### Personal
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
 
 ---
 
-## 🟢 NORMAL — Sin prisa
+## 🟢 NORMAL — Próximas semanas
 
-> _(Sin tareas normales registradas)_
+### Trabajo
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
 
----
-
-## ✅ Completadas hoy
-
-> _(Ninguna aún — el día acaba de comenzar)_
-
----
-
-## 📋 Resumen Ejecutivo
-
-| Indicador        | Valor |
-|-----------------|-------|
-| Total activas   | 0     |
-| Urgentes hoy    | 0     |
-| Completadas hoy | 0     |
-| Estado general  | ⚪ Pizarra en blanco |
+### Personal
+- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
+- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
 
 ---
 
-### ⚡ Acción recomendada
-**TAREAS.md está vacío.** Dedica los primeros 15 minutos (9:00–9:15) a rellenar tus tareas reales:
-1. Abre `TAREAS.md`
-2. Reemplaza los placeholders con tus tareas reales
-3. Añade fechas límite
-4. El agente las organizará automáticamente mañana
+## ✅ COMPLETADAS HOY
+*(ninguna aún)*
 
 ---
 
-*Próximo escaneo automático: mañana a las 9:00*
+## 📊 RESUMEN EJECUTIVO
+
+| Categoría       | Cantidad |
+|-----------------|----------|
+| 🔴 Urgentes     | 4        |
+| 🟡 Importantes  | 4        |
+| 🟢 Normales     | 4        |
+| ✅ Completadas  | 0        |
+| **Total activas** | **12** |
+
+---
+
+> ⚠️ **Nota:** Las tareas en TAREAS.md aún no tienen descripciones reales.
+> Rellena los campos "Tarea 1", "Tarea 2"... con tus tareas concretas y el agente
+> generará una agenda más útil en el próximo escaneo.
+
+---
+*Agenda generada el 2026-12-05 — Próxima actualización: mañana automáticamente*
