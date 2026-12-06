@@ -1,65 +1,51 @@
-# 📅 AGENDA DEL DÍA — Sábado 5 de diciembre de 2026
+# 📅 Agenda del Día — Domingo, 6 de Diciembre de 2026
 
 > Generada automáticamente | Horario laboral: 9:00–19:00
 
 ---
 
-## 🔴 URGENTES — Acción inmediata
+## 🔴 URGENTES — Para hoy
 
-### Trabajo
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
-
-### Personal
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
+> ⚠️ No hay tareas urgentes registradas. Agrega tareas en TAREAS.md para verlas aquí.
 
 ---
 
 ## 🟡 IMPORTANTES — Esta semana
 
-### Trabajo
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
-
-### Personal
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
+> ⚠️ No hay tareas importantes registradas aún.
 
 ---
 
 ## 🟢 NORMAL — Próximas semanas
 
-### Trabajo
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
-
-### Personal
-- [ ] Tarea 1 *(sin descripción — completar en TAREAS.md)*
-- [ ] Tarea 2 *(sin descripción — completar en TAREAS.md)*
+> ⚠️ No hay tareas normales registradas aún.
 
 ---
 
 ## ✅ COMPLETADAS HOY
-*(ninguna aún)*
+
+> Sin tareas completadas registradas hoy.
 
 ---
 
-## 📊 RESUMEN EJECUTIVO
+## 📊 Resumen Ejecutivo
 
-| Categoría       | Cantidad |
-|-----------------|----------|
-| 🔴 Urgentes     | 4        |
-| 🟡 Importantes  | 4        |
-| 🟢 Normales     | 4        |
-| ✅ Completadas  | 0        |
-| **Total activas** | **12** |
+| Categoría       | Total |
+|-----------------|-------|
+| 🔴 Urgentes     | 0     |
+| 🟡 Importantes  | 0     |
+| 🟢 Normal       | 0     |
+| ✅ Completadas  | 0     |
+
+### 💡 Acción Recomendada
+
+Tu lista de tareas en **TAREAS.md** está vacía. Para aprovechar tu agenda automática:
+
+1. Abre `TAREAS.md`
+2. Reemplaza los placeholders con tus tareas reales
+3. Agrega fechas límite donde corresponda
+4. El agente las organizará automáticamente en la próxima ejecución
 
 ---
 
-> ⚠️ **Nota:** Las tareas en TAREAS.md aún no tienen descripciones reales.
-> Rellena los campos "Tarea 1", "Tarea 2"... con tus tareas concretas y el agente
-> generará una agenda más útil en el próximo escaneo.
-
----
-*Agenda generada el 2026-12-05 — Próxima actualización: mañana automáticamente*
+*Próximo escaneo automático: mañana a primera hora*
