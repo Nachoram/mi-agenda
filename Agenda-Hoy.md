@@ -1,51 +1,47 @@
-# 📅 Agenda del Día — Domingo, 6 de Diciembre de 2026
+# 📅 Agenda del Día — Lunes 7 de Diciembre de 2026
 
-> Generada automáticamente | Horario laboral: 9:00–19:00
-
----
-
-## 🔴 URGENTES — Para hoy
-
-> ⚠️ No hay tareas urgentes registradas. Agrega tareas en TAREAS.md para verlas aquí.
+> Generado automáticamente | Horario laboral: 9:00–19:00
 
 ---
 
-## 🟡 IMPORTANTES — Esta semana
+## 🔴 URGENTES HOY
 
-> ⚠️ No hay tareas importantes registradas aún.
+> ⚠️ No hay tareas urgentes registradas. Agrega tareas con fecha límite en TAREAS.md.
 
 ---
 
-## 🟢 NORMAL — Próximas semanas
+## 🟡 IMPORTANTES ESTA SEMANA
 
-> ⚠️ No hay tareas normales registradas aún.
+> ⚠️ No hay tareas importantes registradas.
+
+---
+
+## 🟢 PRÓXIMAS SEMANAS
+
+> ⚠️ No hay tareas normales registradas.
 
 ---
 
 ## ✅ COMPLETADAS HOY
 
-> Sin tareas completadas registradas hoy.
+> Sin tareas completadas aún hoy.
 
 ---
 
 ## 📊 Resumen Ejecutivo
 
-| Categoría       | Total |
-|-----------------|-------|
-| 🔴 Urgentes     | 0     |
-| 🟡 Importantes  | 0     |
-| 🟢 Normal       | 0     |
-| ✅ Completadas  | 0     |
+| Indicador | Valor |
+|---|---|
+| Tareas urgentes | 0 |
+| Tareas importantes | 0 |
+| Tareas normales | 0 |
+| Completadas hoy | 0 |
 
-### 💡 Acción Recomendada
-
-Tu lista de tareas en **TAREAS.md** está vacía. Para aprovechar tu agenda automática:
-
-1. Abre `TAREAS.md`
-2. Reemplaza los placeholders con tus tareas reales
-3. Agrega fechas límite donde corresponda
-4. El agente las organizará automáticamente en la próxima ejecución
+**Estado**: TAREAS.md está en blanco — es el momento perfecto para organizarte.
 
 ---
 
-*Próximo escaneo automático: mañana a primera hora*
+## 💡 Próximo paso
+
+Abre `TAREAS.md` y agrega tus tareas reales. El agente las organizará automáticamente mañana a primera hora.
+
