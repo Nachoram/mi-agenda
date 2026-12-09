@@ -1,10 +1,18 @@
-# 📅 AGENDA DEL DÍA — Martes 8 de Diciembre de 2026
+# 📅 Agenda del Día — Miércoles 9 de Diciembre, 2026
 
-> Generada automáticamente | Horario laboral: 09:00 — 19:00
+> Generado automáticamente | Horario laboral: 9:00 - 19:00
 
 ---
 
-## 🔴 URGENTES (Hoy / Mañana)
+## 🎯 Resumen Ejecutivo
+
+**Estado:** TAREAS.md no tiene tareas concretas registradas aún. El sistema está listo y esperando que añadas tus tareas reales.
+
+**Acción requerida:** Edita `TAREAS.md` y reemplaza los placeholders con tus tareas reales.
+
+---
+
+## 🔴 URGENTES — Para hoy/mañana
 
 ### Trabajo
 - [ ] Tarea 1 *(sin fecha límite — pendiente de completar)*
@@ -16,7 +24,7 @@
 
 ---
 
-## 🟡 IMPORTANTES (Esta semana)
+## 🟡 IMPORTANTES — Esta semana
 
 ### Trabajo
 - [ ] Tarea 1
@@ -28,7 +36,7 @@
 
 ---
 
-## 🟢 NORMAL (Próximas semanas)
+## 🟢 NORMAL — Próximas semanas
 
 ### Trabajo
 - [ ] Tarea 1
@@ -41,24 +49,21 @@
 ---
 
 ## ✅ COMPLETADAS HOY
-*(Sin tareas completadas registradas)*
+
+*(Sin tareas completadas aún)*
 
 ---
 
-## 📊 RESUMEN EJECUTIVO
+## 📊 Estadísticas del Día
 
-| Categoría       | Cantidad |
-|-----------------|----------|
-| 🔴 Urgentes     | 4        |
-| 🟡 Importantes  | 4        |
-| 🟢 Normal       | 4        |
-| ✅ Completadas  | 0        |
-| **Total activas** | **12** |
-
----
-
-> ⚠️ **Nota:** El archivo TAREAS.md aún contiene datos de plantilla.
-> Edita TAREAS.md con tus tareas reales para obtener una agenda personalizada.
+| Métrica | Valor |
+|---------|-------|
+| Tareas urgentes | 4 (placeholders) |
+| Tareas importantes | 4 (placeholders) |
+| Tareas normales | 4 (placeholders) |
+| Completadas hoy | 0 |
+| Total activas | 12 |
 
 ---
-*Próximo escaneo automático: mañana por la mañana*
+
+> 💡 **Próximo escaneo:** Automático cada mañana. Edita TAREAS.md para ver resultados reales.
