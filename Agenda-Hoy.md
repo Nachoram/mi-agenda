@@ -1,62 +1,47 @@
-# 📅 Agenda del Día — Jueves 10 de diciembre de 2026
+# 📅 AGENDA DEL DÍA — Jueves 11 de diciembre de 2026
 
-> Generado automáticamente | Horario laboral: 9:00–19:00
+> Generada automáticamente | Horario laboral: 09:00 – 19:00
 
 ---
 
 ## 🔴 URGENTES — Para hoy
 
-### Trabajo
-- [ ] Tarea 1 *(sin fecha límite definida)*
-- [ ] Tarea 2 *(sin fecha límite definida)*
-
-### Personal
-- [ ] Tarea 1 *(sin fecha límite definida)*
-- [ ] Tarea 2 *(sin fecha límite definida)*
+> ⚠️ No hay tareas urgentes registradas. Revisa TAREAS.md y añade tus tareas pendientes.
 
 ---
 
 ## 🟡 IMPORTANTES — Esta semana
 
-### Trabajo
-- [ ] Tarea 1
-- [ ] Tarea 2
-
-### Personal
-- [ ] Tarea 1
-- [ ] Tarea 2
+> ⚠️ No hay tareas importantes registradas.
 
 ---
 
 ## 🟢 NORMAL — Próximas semanas
 
-### Trabajo
-- [ ] Tarea 1
-- [ ] Tarea 2
-
-### Personal
-- [ ] Tarea 1
-- [ ] Tarea 2
+> ⚠️ No hay tareas normales registradas.
 
 ---
 
 ## ✅ COMPLETADAS HOY
-- *(ninguna registrada aún)*
+
+> Sin tareas completadas aún.
 
 ---
 
-## 📊 Resumen Ejecutivo
+## 📊 RESUMEN EJECUTIVO
 
-| Categoría       | Total |
-|-----------------|-------|
-| 🔴 Urgentes     | 4     |
-| 🟡 Importantes  | 4     |
-| 🟢 Normal       | 4     |
-| ✅ Completadas  | 0     |
-| **Total activas** | **12** |
-
-> **Nota:** Las tareas en TAREAS.md son plantillas sin contenido real aún.
-> Edita TAREAS.md con tus tareas concretas para aprovechar al máximo la agenda automática.
+| Métrica            | Valor |
+|--------------------|-------|
+| Tareas urgentes    | 0     |
+| Tareas importantes | 0     |
+| Tareas normales    | 0     |
+| Completadas hoy    | 0     |
+| Total activas      | 0     |
 
 ---
-*Próximo escaneo del agente: automático cada mañana*
+
+## 💡 ACCIÓN REQUERIDA
+
+**TAREAS.md está vacío.** Para que el agente funcione correctamente, abre `TAREAS.md` y añade tus tareas reales en cada sección (Urgentes / Importantes / Normal) con sus fechas límite.
+
+Próximo escaneo automático: mañana por la mañana.
