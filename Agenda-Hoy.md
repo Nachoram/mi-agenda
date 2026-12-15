@@ -1,47 +1,49 @@
-# 📅 AGENDA DEL DÍA — Jueves 11 de diciembre de 2026
+# 📅 Agenda del Día — Martes 15 de Diciembre, 2026
 
-> Generada automáticamente | Horario laboral: 09:00 – 19:00
+> Generado automáticamente a las 12:10 UTC
+
+---
+
+## 📊 Resumen Ejecutivo
+
+**Estado del día:** Sin tareas activas registradas  
+**Horario laboral:** 9:00 – 19:00  
+**Consejo del día:** Es el momento perfecto para planificar. Agrega tus tareas en TAREAS.md y el agente las organizará mañana.
 
 ---
 
 ## 🔴 URGENTES — Para hoy
 
-> ⚠️ No hay tareas urgentes registradas. Revisa TAREAS.md y añade tus tareas pendientes.
+> No hay tareas urgentes registradas.
 
 ---
 
 ## 🟡 IMPORTANTES — Esta semana
 
-> ⚠️ No hay tareas importantes registradas.
+> No hay tareas importantes registradas.
 
 ---
 
 ## 🟢 NORMAL — Próximas semanas
 
-> ⚠️ No hay tareas normales registradas.
+> No hay tareas normales registradas.
 
 ---
 
-## ✅ COMPLETADAS HOY
+## ✅ Completadas Hoy
 
-> Sin tareas completadas aún.
-
----
-
-## 📊 RESUMEN EJECUTIVO
-
-| Métrica            | Valor |
-|--------------------|-------|
-| Tareas urgentes    | 0     |
-| Tareas importantes | 0     |
-| Tareas normales    | 0     |
-| Completadas hoy    | 0     |
-| Total activas      | 0     |
+> Sin registros de tareas completadas aún.
 
 ---
 
-## 💡 ACCIÓN REQUERIDA
+## 💡 Acción Recomendada
 
-**TAREAS.md está vacío.** Para que el agente funcione correctamente, abre `TAREAS.md` y añade tus tareas reales en cada sección (Urgentes / Importantes / Normal) con sus fechas límite.
+Tu lista de tareas está vacía. Para que el agente pueda organizarte el día:
 
-Próximo escaneo automático: mañana por la mañana.
+1. Abre **TAREAS.md**
+2. Llena las secciones con tus tareas reales y fechas límite
+3. El agente escaneará mañana a las 12:10 UTC y generará tu agenda
+
+---
+
+*Próximo escaneo automático: Miércoles 16 de Diciembre, 2026 a las 12:10 UTC*
