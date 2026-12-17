@@ -1,53 +1,55 @@
-# 📅 Agenda del Día — Miércoles 16 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Jueves, 17 de Diciembre 2026
 
-> Generado automáticamente a las 12:10 UTC
+> Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
 ---
 
-## 🔴 URGENTES — Para hoy
+## 🗂️ RESUMEN EJECUTIVO
 
-> ⚠️ **Sin tareas urgentes definidas.** Agrega tus tareas urgentes en TAREAS.md.
+**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md  
+**Tareas activas:** 0  
+**Tareas completadas:** 0  
+**Recomendación:** Tómate 5 minutos ahora para rellenar TAREAS.md con tus tareas reales. El agente organizará todo automáticamente en el próximo escaneo.
+
+---
+
+## 🔴 URGENTES — Hoy/Mañana
+
+> No hay tareas urgentes registradas.
+
+*Para agregar urgentes, edita TAREAS.md en la sección `## 🔴 URGENTES`.*
 
 ---
 
 ## 🟡 IMPORTANTES — Esta semana
 
-> ⚠️ **Sin tareas importantes definidas.** Agrega tus tareas de la semana en TAREAS.md.
+> No hay tareas importantes registradas.
+
+*Para agregar importantes, edita TAREAS.md en la sección `## 🟡 IMPORTANTES`.*
 
 ---
 
 ## 🟢 NORMAL — Próximas semanas
 
-> ⚠️ **Sin tareas normales definidas.** Agrega tus tareas pendientes en TAREAS.md.
+> No hay tareas normales registradas.
+
+*Para agregar tareas normales, edita TAREAS.md en la sección `## 🟢 NORMAL`.*
 
 ---
 
 ## ✅ COMPLETADAS HOY
 
-> Sin tareas completadas aún. ¡El día acaba de comenzar!
+> Ninguna registrada aún.
 
 ---
 
-## 📊 RESUMEN EJECUTIVO
+## 💡 SUGERENCIA DEL DÍA
 
-| Métrica           | Valor |
-|-------------------|-------|
-| Tareas urgentes   | 0     |
-| Tareas importantes| 0     |
-| Tareas normales   | 0     |
-| Completadas hoy   | 0     |
+Es jueves — a 1 día del fin de semana. Es buen momento para:
+- Cerrar tareas abiertas de la semana
+- Revisar lo que quedó pendiente
+- Planificar la semana siguiente
 
 ---
 
-## 💡 ACCIÓN RECOMENDADA
-
-Tu archivo **TAREAS.md** está vacío. Para que el agente automático funcione correctamente:
-
-1. Abre `TAREAS.md`
-2. Reemplaza los placeholders ("Tarea 1", "Tarea 2") con tus tareas reales
-3. Agrega fechas límite donde sea necesario
-4. El agente generará tu agenda automáticamente cada mañana
-
----
-
-*Horario laboral: 9:00 – 19:00 | Próximo escaneo: Mañana a las 12:10 UTC*
+*Próximo escaneo automático: Mañana por la mañana*
