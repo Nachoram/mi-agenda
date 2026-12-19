@@ -1,42 +1,23 @@
-# 📅 AGENDA DEL DÍA — Viernes, 18 de Diciembre 2026
+# 📅 Agenda de Hoy — 19 de diciembre de 2026
 
-> Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
+Horario laboral: 9:00 – 19:00
 
----
+## 🎯 Prioridades del día
+Sin tareas reales registradas en TAREAS.md (solo contiene la plantilla).
 
-## 🗂️ RESUMEN EJECUTIVO
+## 🔴 Urgentes (hoy/mañana)
+- Ninguna registrada
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
-**Tareas activas:** 0
-**Tareas completadas:** 0
-**Recomendación:** Dedica 5 minutos a rellenar TAREAS.md con tus tareas reales; el agente las organizará en el próximo escaneo.
+## 🟡 Importantes (esta semana)
+- Ninguna registrada
 
----
+## 🟢 Normal (próximas semanas)
+- Ninguna registrada
 
-## 🎯 PRIORIDADES DEL DÍA
+## ✅ Completadas
+- Ninguna
 
-1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Cerrar pendientes de la semana
-3. Planificar la semana siguiente (17:30 – 18:30)
-
-## 🔴 URGENTES — Hoy/Mañana
-> No hay tareas urgentes registradas.
-
-## 🟡 IMPORTANTES — Esta semana
-> No hay tareas importantes registradas.
-
-## 🟢 NORMAL — Próximas semanas
-> No hay tareas normales registradas.
-
-## ✅ COMPLETADAS HOY
-> Ninguna registrada.
-
----
-
-## 💡 SUGERENCIA DEL DÍA
-
-Es viernes: buen momento para cerrar pendientes, revisar Clientes/Juicios y dejar planificada la semana próxima.
-
----
-
-*Próximo escaneo automático: mañana por la mañana*
+## 📊 Resumen ejecutivo
+- Tareas activas: 0
+- Completadas hoy: 0
+- Acción sugerida: reemplaza los marcadores "Tarea 1 / Tarea 2" en TAREAS.md por tus tareas reales, con fecha límite, para que la próxima agenda sea útil.
