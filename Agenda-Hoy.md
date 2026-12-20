@@ -1,4 +1,4 @@
-# 📅 AGENDA DEL DÍA — Viernes, 18 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Domingo, 20 de Diciembre 2026
 
 > Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
@@ -15,9 +15,9 @@
 
 ## 🎯 PRIORIDADES DEL DÍA
 
-1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Cerrar pendientes de la semana
-3. Planificar la semana siguiente (17:30 – 18:30)
+1. Rellenar TAREAS.md con pendientes reales (5–10 min)
+2. Revisar Clientes/Juicios por plazos de la semana próxima
+3. Planificar la semana que empieza mañana (lunes 21)
 
 ## 🔴 URGENTES — Hoy/Mañana
 > No hay tareas urgentes registradas.
@@ -35,7 +35,7 @@
 
 ## 💡 SUGERENCIA DEL DÍA
 
-Es viernes: buen momento para cerrar pendientes, revisar Clientes/Juicios y dejar planificada la semana próxima.
+Es domingo: un buen momento para dejar la semana planificada y empezar el lunes con claridad.
 
 ---
 
