@@ -1,4 +1,4 @@
-# 📅 AGENDA DEL DÍA — Lunes, 21 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Martes, 22 de Diciembre 2026
 
 > Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
@@ -16,8 +16,8 @@
 ## 🎯 PRIORIDADES DEL DÍA
 
 1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Revisar Clientes/Juicios para plazos de la semana (09:15 – 10:00)
-3. Planificar la semana de Navidad y cierres de fin de año (17:30 – 18:30)
+2. Cerrar pendientes de clientes y juicios antes de las fiestas (09:15 – 11:00)
+3. Compras y regalos de Navidad: quedan 3 días (16:00 – 18:00)
 
 ## 🔴 URGENTES — Hoy/Mañana
 > No hay tareas urgentes registradas.
@@ -35,7 +35,7 @@
 
 ## 💡 SUGERENCIA DEL DÍA
 
-Es lunes y la Navidad está cerca: define qué debe quedar cerrado antes de las fiestas (juicios, clientes, compras, regalos).
+Navidad es el viernes: define qué debe quedar cerrado antes (juicios, clientes, compras, regalos).
 
 ---
 
