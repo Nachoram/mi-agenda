@@ -1,42 +1,23 @@
-# 📅 AGENDA DEL DÍA — Martes, 22 de Diciembre 2026
+# 📅 Agenda de Hoy — 2026-12-25
 
-> Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
+> Horario laboral: 9:00–19:00
 
----
+## 🎯 Prioridades del día
+Sin tareas reales registradas: TAREAS.md solo contiene la plantilla ("Tarea 1", "Tarea 2" sin descripción ni fecha).
 
-## 🗂️ RESUMEN EJECUTIVO
+## 🔴 Urgentes (hoy/mañana)
+- (ninguna)
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
-**Tareas activas:** 0
-**Tareas completadas:** 0
-**Recomendación:** Dedica 5 minutos a rellenar TAREAS.md con tus tareas reales; el agente las organizará en el próximo escaneo.
+## 🟡 Importantes (esta semana)
+- (ninguna)
 
----
+## 🟢 Normal (próximas semanas)
+- (ninguna)
 
-## 🎯 PRIORIDADES DEL DÍA
+## ✅ Completadas
+- (ninguna)
 
-1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Cerrar pendientes de clientes y juicios antes de las fiestas (09:15 – 11:00)
-3. Compras y regalos de Navidad: quedan 3 días (16:00 – 18:00)
-
-## 🔴 URGENTES — Hoy/Mañana
-> No hay tareas urgentes registradas.
-
-## 🟡 IMPORTANTES — Esta semana
-> No hay tareas importantes registradas.
-
-## 🟢 NORMAL — Próximas semanas
-> No hay tareas normales registradas.
-
-## ✅ COMPLETADAS HOY
-> Ninguna registrada.
-
----
-
-## 💡 SUGERENCIA DEL DÍA
-
-Navidad es el viernes: define qué debe quedar cerrado antes (juicios, clientes, compras, regalos).
-
----
-
-*Próximo escaneo automático: mañana por la mañana*
+## 📝 Resumen ejecutivo
+- Tareas activas: 0
+- Completadas hoy: 0
+- Acción sugerida: agrega tus tareas reales en TAREAS.md para que mañana la agenda se genere con contenido.
