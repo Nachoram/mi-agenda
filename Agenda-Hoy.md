@@ -1,4 +1,4 @@
-# 📅 AGENDA DEL DÍA — Martes, 22 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Sábado, 26 de Diciembre 2026
 
 > Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
@@ -9,15 +9,15 @@
 **Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
 **Tareas activas:** 0
 **Tareas completadas:** 0
-**Recomendación:** Dedica 5 minutos a rellenar TAREAS.md con tus tareas reales; el agente las organizará en el próximo escaneo.
+**Recomendación:** Es fin de semana tras Navidad: dedica 5 minutos a volcar tus pendientes reales en TAREAS.md para arrancar la semana del lunes 28 con todo organizado.
 
 ---
 
 ## 🎯 PRIORIDADES DEL DÍA
 
 1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Cerrar pendientes de clientes y juicios antes de las fiestas (09:15 – 11:00)
-3. Compras y regalos de Navidad: quedan 3 días (16:00 – 18:00)
+2. Revisar juicios y clientes que vencen la semana del 28 (09:15 – 11:00)
+3. Planificar cierre de año: finanzas y compras pendientes (16:00 – 18:00)
 
 ## 🔴 URGENTES — Hoy/Mañana
 > No hay tareas urgentes registradas.
@@ -35,7 +35,7 @@
 
 ## 💡 SUGERENCIA DEL DÍA
 
-Navidad es el viernes: define qué debe quedar cerrado antes (juicios, clientes, compras, regalos).
+Se acerca fin de año (jueves 31): define qué debe quedar cerrado antes (juicios, clientes, finanzas).
 
 ---
 
