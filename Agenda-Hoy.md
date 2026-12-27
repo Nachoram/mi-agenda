@@ -1,23 +1,22 @@
-# 📅 AGENDA DEL DÍA — Sábado, 26 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Domingo, 27 de Diciembre 2026
 
-> Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
+> Generado automáticamente | Jornada: 09:00 – 19:00
 
 ---
 
 ## 🗂️ RESUMEN EJECUTIVO
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
-**Tareas activas:** 0
-**Tareas completadas:** 0
-**Recomendación:** Es fin de semana tras Navidad: dedica 5 minutos a volcar tus pendientes reales en TAREAS.md para arrancar la semana del lunes 28 con todo organizado.
+**Estado del día:** ⚠️ TAREAS.md sigue siendo la plantilla vacía (sin tareas reales)
+**Tareas activas:** 0 | **Completadas:** 0
+**Recomendación:** Es domingo: dedica 10 minutos a volcar tus pendientes en TAREAS.md para arrancar el lunes 28 organizado.
 
 ---
 
 ## 🎯 PRIORIDADES DEL DÍA
 
 1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Revisar juicios y clientes que vencen la semana del 28 (09:15 – 11:00)
-3. Planificar cierre de año: finanzas y compras pendientes (16:00 – 18:00)
+2. Revisar juicios y clientes con vencimientos la semana del 28 (09:15 – 11:00)
+3. Planificar cierre de año (jueves 31): finanzas y compras (16:00 – 18:00)
 
 ## 🔴 URGENTES — Hoy/Mañana
 > No hay tareas urgentes registradas.
@@ -30,12 +29,6 @@
 
 ## ✅ COMPLETADAS HOY
 > Ninguna registrada.
-
----
-
-## 💡 SUGERENCIA DEL DÍA
-
-Se acerca fin de año (jueves 31): define qué debe quedar cerrado antes (juicios, clientes, finanzas).
 
 ---
 
