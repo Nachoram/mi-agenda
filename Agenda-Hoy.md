@@ -1,4 +1,4 @@
-# 📅 AGENDA DEL DÍA — Lunes, 28 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Martes, 29 de Diciembre 2026
 
 > Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
@@ -6,10 +6,10 @@
 
 ## 🗂️ RESUMEN EJECUTIVO
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
+**Estado del día:** ⚠️ TAREAS.md sigue siendo la plantilla vacía (sin tareas reales)
 **Tareas activas:** 0
 **Tareas completadas:** 0
-**Recomendación:** Es lunes y la semana cierra el jueves 31. Dedica los primeros 15 minutos a volcar tus pendientes reales en TAREAS.md; así mañana la agenda saldrá completa.
+**Recomendación:** Quedan 2 días hábiles para el cierre de año (jueves 31). Vuelca tus pendientes reales en TAREAS.md para que la agenda de mañana salga completa.
 
 ---
 
@@ -35,7 +35,7 @@
 
 ## 💡 SUGERENCIA DEL DÍA
 
-Quedan 3 días hábiles para el cierre de año (jueves 31): define qué debe quedar cerrado antes (juicios, clientes, finanzas).
+Define qué debe quedar cerrado antes del jueves 31: juicios, clientes, finanzas.
 
 ---
 
