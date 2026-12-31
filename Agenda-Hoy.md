@@ -1,42 +1,23 @@
-# 📅 AGENDA DEL DÍA — Miércoles, 30 de Diciembre 2026
+# 📅 Agenda de Hoy — 31 de diciembre de 2026
 
-> Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
+> Horario laboral: 9:00 – 19:00
 
----
+## 🎯 Prioridades del día
+No hay tareas reales registradas en `TAREAS.md` (solo la plantilla con "Tarea 1 / Tarea 2").
 
-## 🗂️ RESUMEN EJECUTIVO
+## 🔴 Urgentes (hoy/mañana)
+- Ninguna registrada.
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
-**Tareas activas:** 0
-**Tareas completadas:** 0
-**Recomendación:** Mañana jueves 31 es el cierre de año. Dedica los primeros 15 minutos a volcar tus pendientes reales en TAREAS.md para que la agenda salga completa.
+## 🟡 Importantes (esta semana)
+- Ninguna registrada.
 
----
+## 🟢 Normal (próximas semanas)
+- Ninguna registrada.
 
-## 🎯 PRIORIDADES DEL DÍA
+## ✅ Completadas
+- Ninguna.
 
-1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Revisar juicios y clientes con vencimientos antes del cierre de año (09:15 – 11:00)
-3. Cerrar pendientes de finanzas y compras (16:00 – 18:00)
-
-## 🔴 URGENTES — Hoy/Mañana
-> No hay tareas urgentes registradas.
-
-## 🟡 IMPORTANTES — Esta semana
-> No hay tareas importantes registradas.
-
-## 🟢 NORMAL — Próximas semanas
-> No hay tareas normales registradas.
-
-## ✅ COMPLETADAS HOY
-> Ninguna registrada.
-
----
-
-## 💡 SUGERENCIA DEL DÍA
-
-Quedan 2 días hábiles para el cierre de año: define qué debe quedar cerrado hoy (juicios, clientes, finanzas).
-
----
-
-*Próximo escaneo automático: mañana por la mañana*
+## 📊 Resumen ejecutivo
+- Tareas activas: 0
+- Completadas hoy: 0
+- Acción sugerida: reemplaza los marcadores de `TAREAS.md` con tus tareas reales (con fecha límite) para que mañana la agenda salga completa. Hoy es fin de año: buen momento para planificar el 2027.
