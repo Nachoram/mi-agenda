@@ -1,4 +1,4 @@
-# 📅 AGENDA DEL DÍA — Miércoles, 30 de Diciembre 2026
+# 📅 AGENDA DEL DÍA — Viernes, 1 de Enero 2027
 
 > Generado automáticamente a las 12:10 UTC | Jornada: 09:00 – 19:00
 
@@ -6,18 +6,18 @@
 
 ## 🗂️ RESUMEN EJECUTIVO
 
-**Estado del día:** ⚠️ Sin tareas concretas registradas en TAREAS.md (sigue siendo la plantilla vacía)
+**Estado del día:** ⚠️ TAREAS.md sigue siendo la plantilla vacía (ninguna tarea real registrada)
 **Tareas activas:** 0
 **Tareas completadas:** 0
-**Recomendación:** Mañana jueves 31 es el cierre de año. Dedica los primeros 15 minutos a volcar tus pendientes reales en TAREAS.md para que la agenda salga completa.
+**Recomendación:** Es Año Nuevo: aprovecha para definir tus metas 2027 y volcar tus pendientes reales en TAREAS.md.
 
 ---
 
 ## 🎯 PRIORIDADES DEL DÍA
 
-1. Rellenar TAREAS.md con pendientes reales (09:00 – 09:15)
-2. Revisar juicios y clientes con vencimientos antes del cierre de año (09:15 – 11:00)
-3. Cerrar pendientes de finanzas y compras (16:00 – 18:00)
+1. Volcar pendientes reales en TAREAS.md (09:00 – 09:30)
+2. Revisar juicios y clientes con vencimientos en enero (09:30 – 11:00)
+3. Planificar el mes: finanzas, compras, cumpleaños y eventos (16:00 – 18:00)
 
 ## 🔴 URGENTES — Hoy/Mañana
 > No hay tareas urgentes registradas.
@@ -35,7 +35,7 @@
 
 ## 💡 SUGERENCIA DEL DÍA
 
-Quedan 2 días hábiles para el cierre de año: define qué debe quedar cerrado hoy (juicios, clientes, finanzas).
+Empieza el año con una agenda real: 10 minutos anotando pendientes hoy te ahorran horas de desorden en enero.
 
 ---
 
